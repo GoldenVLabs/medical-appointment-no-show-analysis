@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Overall appointment outcomes</title>
+  <desc id="desc">Horizontal bars show 79.8 percent of appointments were attended and 20.2 percent were missed.</desc>
+  <rect width="1200" height="675" fill="#f8fafc"/>
+  <text x="80" y="85" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#172554">Overall Appointment Outcomes</text>
+  <text x="80" y="125" font-family="Arial, sans-serif" font-size="22" fill="#64748b">Share of scheduled appointments</text>
+  <line x1="300" y1="540" x2="1100" y2="540" stroke="#cbd5e1" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-size="18" fill="#64748b" text-anchor="middle"><text x="300" y="575">0%</text><text x="500" y="575">25%</text><text x="700" y="575">50%</text><text x="900" y="575">75%</text><text x="1100" y="575">100%</text></g>
+  <g stroke="#e2e8f0" stroke-width="2"><line x1="300" y1="180" x2="300" y2="540"/><line x1="500" y1="180" x2="500" y2="540"/><line x1="700" y1="180" x2="700" y2="540"/><line x1="900" y1="180" x2="900" y2="540"/><line x1="1100" y1="180" x2="1100" y2="540"/></g>
+  <g font-family="Arial, sans-serif"><text x="270" y="285" text-anchor="end" font-size="27" font-weight="700" fill="#334155">Attended</text><rect x="300" y="235" width="638.4" height="76" rx="10" fill="#0f766e"/><text x="960" y="285" font-size="28" font-weight="700" fill="#0f766e">79.8%</text><text x="270" y="445" text-anchor="end" font-size="27" font-weight="700" fill="#334155">No-show</text><rect x="300" y="395" width="161.6" height="76" rx="10" fill="#e76f51"/><text x="483" y="445" font-size="28" font-weight="700" fill="#c2412d">20.2%</text></g>
+  <text x="80" y="635" font-family="Arial, sans-serif" font-size="17" fill="#94a3b8">Source: verified aggregate results from the project analysis</text>
+</svg>
+
