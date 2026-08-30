@@ -1,0 +1,45 @@
+# Source data and patient-level files
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.jsonl
+*.ndjson
+*.xls
+*.xlsx
+data/
+raw/
+patient_data/
+patient-level/
+exports/
+
+# Common dataset naming patterns
+*no[-_ ]show*appointment*
+*noshowappointment*
+*patient*
+
+# Jupyter and Python artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments, secrets, and local configuration
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# Generated output and editor/OS files
+output/
+reports/generated/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+
